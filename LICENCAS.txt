@@ -1,6 +1,6 @@
 Second Place
 
-A função Caber no Discord adapta a ideia e o ciclo de duas passadas da ferramenta Fit do QUANT
+A função Comprimir adapta a ideia e o ciclo de duas passadas da ferramenta Fit do QUANT
 (https://github.com/noqter/QUANT), sob a licença abaixo. O restante do código é próprio.
 ffmpeg, yt-dlp e deno são baixados dos projetos oficiais e seguem as licenças deles.
 
@@ -26,6 +26,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+
+As captions usam uma versão estreitada da fonte Jost, com outro nome (Legenda Estreita), sob a mesma licença da Poppins, a SIL Open Font License 1.1, que está logo abaixo:
+
+Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)
 
 Os números do aviso de clipe usam a fonte Poppins:
 
