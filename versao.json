@@ -1,11 +1,10 @@
 {
- "versao": "3.4",
- "arquivo": "Instalar-Second-Place-3.4.exe",
- "sha256": "80d19699427a5c1459c8cd635853335566ae58cf1884dcab0205cd1b4ee905ad",
+ "versao": "3.5",
+ "arquivo": "Instalar-Second-Place-3.5.exe",
+ "sha256": "bfb9f5c7a187fd0ca6709b3bb9e238687a84082dc42c44079b7c671d0e36df59",
  "novidades": [
-  "Player sem travar, com a barra dentro do vídeo",
-  "O clipe aparece em Mídias assim que você aperta o atalho",
-  "Versão celular agora fica no Converter, com caption, círculo e GIF",
-  "Botão de voltar e botões laterais do mouse"
+  "O app abre pela pesquisa do Windows, Menu Iniciar e atalhos, mesmo já estando ligado",
+  "Ícone do Second Place perto do relógio: rosa gravando, cinza desligado",
+  "Avisa mais rápido quando sai versão nova"
  ]
 }
