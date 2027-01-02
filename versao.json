@@ -1,10 +1,10 @@
 {
- "versao": "3.5",
- "arquivo": "Instalar-Second-Place-3.5.exe",
- "sha256": "bfb9f5c7a187fd0ca6709b3bb9e238687a84082dc42c44079b7c671d0e36df59",
+ "versao": "3.7",
+ "arquivo": "Instalar-Second-Place-3.7.exe",
+ "sha256": "3bee79978e808d48c68006594e3574ea8d5ac0a20820199b947145dff132aa97",
  "novidades": [
-  "O app abre pela pesquisa do Windows, Menu Iniciar e atalhos, mesmo já estando ligado",
-  "Ícone do Second Place perto do relógio: rosa gravando, cinza desligado",
-  "Avisa mais rápido quando sai versão nova"
+  "Corrigida a voz do microfone que ia atrasando nos clipes",
+  "Novo ajuste Adiantar a voz, para microfones que já têm atraso próprio",
+  "Ajustes mostra a versão atual e um botão para procurar atualização"
  ]
 }
